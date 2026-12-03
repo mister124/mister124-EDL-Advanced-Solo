@@ -7,7 +7,7 @@
 | `models/`, `week12_sac/` | `starter/week12/models/` 원본 모델, `edl_advanced/` 단일 큐브 환경·보상·SAC·평가 |
 | `config.yaml` | `configs/advanced.json` (26D 관측/6D 행동·30초 과제) |
 | `run_on_cpu.py` | `scripts/run_experiment.py` (CPU 학습·로그·복구), `edl_advanced.evaluate` |
-| 실습 README | 아래 1인 순서와 `LAB_RUNBOOK.md` |
+| 실습 README | [practice.md](practice.md)의 단계별 1인 순서와 `LAB_RUNBOOK.md` |
 
 이 저장소는 기존 팀 저장소의 코드 출발점이다. **현재 가능한 것은 시뮬레이션 검사, scripted 물리 과제, SAC 학습·평가, 완전한 외부 JSON의 오프라인 변환과 모터 없는 정책 추론까지다.** 26D 관측의 학습용 cube XYZ/yaw는 시뮬레이터 상태에서 온다. 카메라의 XYZ/yaw 추정, 현재 설치된 ROS/driver에 대한 변환, 모터 제어, 실물 성공 판정은 아직 구현·검증되지 않았다. 그 단계가 완료된 것처럼 실행하지 않는다.
 
@@ -26,7 +26,7 @@ LAB_RUNBOOK.md         한 사람이 처음부터 현장까지 진행하는 순�
 
 ## 시작
 
-저장소 루트에서 [LAB_RUNBOOK.md](LAB_RUNBOOK.md)의 0단계부터 실행한다. Windows PowerShell과 Ubuntu/macOS Bash·zsh 명령을 각각 제공한다. `.venv`, `runs/`, 정책 ZIP·영상·로그는 Git에 넣지 않는다. 기존 run 이름을 다시 사용하지 않는다.
+저장소 루트에서 [practice.md](practice.md)의 0단계부터 실행한다. 각 단계에 기기, 프로젝트 폴더 설정, Codex/Cowork 프롬프트, 사용자 명령, 기대 출력, 다음 단계 게이트와 실패 처리가 있다. 세부 복구·하드웨어 주의사항은 [LAB_RUNBOOK.md](LAB_RUNBOOK.md)를 함께 본다.
 
 ## 검증 기준
 
