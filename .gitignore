@@ -1,0 +1,32 @@
+# Local tools and imported course materials
+.tooling/
+course_materials/
+library-read-*/
+
+# Python and ROS 2 build output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+build/
+install/
+log/
+*.egg-info/
+
+# Experiment output: final policy delivery is tracked separately
+runs/
+logs/
+checkpoints/
+videos/
+wandb/
+outputs/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,5 @@
+# Versions from the supplied classroom requirements; simulation subset shared.
+-r requirements-simulation.txt
+stable-baselines3==2.9.2
+torch==2.9.1
+tensorboard==2.20.0

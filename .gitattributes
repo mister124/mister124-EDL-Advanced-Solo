@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Preserve classroom source/model bytes and their provenance hashes exactly.
+starter/** -text
+*.stl -text
+*.png -text
+*.zip -text

@@ -1,0 +1,38 @@
+{
+  "environment_version": "advanced_state26_action6_v2",
+  "control": {
+    "frame_skip": 25,
+    "position_scale_m": [0.008, 0.008, 0.006],
+    "wrist_scale_rad": [0.10, 0.10],
+    "gripper_range_rad": [-0.05, 0.6],
+    "eef_low_m": [0.15, -0.14, 0.004],
+    "eef_high_m": [0.41, 0.14, 0.16],
+    "max_arm_delta_rad": 0.18,
+    "ik_iterations": 70,
+    "ik_max_error_m": 0.003
+  },
+  "training": {
+    "total_timesteps": 120000,
+    "seed": 42,
+    "gamma": 0.99,
+    "learning_rate": 0.0003,
+    "buffer_size": 100000,
+    "learning_starts": 5000,
+    "batch_size": 256,
+    "tau": 0.005,
+    "ent_coef": "auto_0.1",
+    "net_arch": [128, 128],
+    "checkpoint_frequency": 10000,
+    "validation_frequency": 30000,
+    "validation_seed": 10000,
+    "validation_episodes": 5
+  },
+  "reward": {
+    "success": 100.0,
+    "failure": -25.0,
+    "step_cost": -0.01,
+    "action_cost": 0.001,
+    "ik_rejection_cost": -0.01,
+    "collision_cost": -0.05
+  }
+}
